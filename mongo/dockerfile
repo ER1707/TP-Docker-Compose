@@ -1,0 +1,5 @@
+FROM mongo:7.0
+
+COPY --chown=mongodb:mongodb init-db.js /docker-entrypoint-initdb.d/
+
+USER mongodb
